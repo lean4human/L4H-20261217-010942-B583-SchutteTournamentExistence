@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010942-B583-SchutteTournamentExistence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "20114b42a5f5d9ca9e2f3a69aa47cb2614f641e29713ddb7339ea97c928df2af",
+      "source": {
+        "revision": "264f0fb3a78dd469fb466d22734738893791d033",
+        "path": "README.md",
+        "sha256": "40bf50e34b292541333fa3b5e86e7e4a9990f23d14c90f40e70bab6028fdfac9",
+        "authors": [
+          "Schütte",
+          "Paul Erdős"
+        ],
+        "locator": "Section 1, p. 221, the first clause of Schütte’s question. Proof in Section 3, pp. 222–223",
+        "prior_credit": "Schütte asked for existence for every positive parameter. Erdős proved it by the probabilistic method in Section 3 of the 1963 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $k$, there exists a finite tournament with at least $k$ vertices and property $S_k$.",
+          "title": "Existence of Schütte tournaments for every positive parameter",
+          "value": "The result provides a finite witness for each positive parameter."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，都存在一个至少有 $k$ 个顶点并具有性质 $S_k$ 的有限竞赛图。",
+          "title": "每个正整数参数下 Schütte 竞赛图的存在性",
+          "value": "该结果为每个正整数参数提供有限见证。"
+        }
+      }
+    }
+  }
 }
